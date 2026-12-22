@@ -1,0 +1,285 @@
+.about-page {
+  min-height: 100vh;
+  background: var(--charcoal);
+}
+
+.about-page-hero {
+  min-height: 410px;
+  display: flex;
+  align-items: center;
+  padding: 138px 32px 72px;
+  background:
+    linear-gradient(rgba(23, 23, 23, 0.68), rgba(23, 23, 23, 0.82)),
+    url('/images/parts of restaurant/Villa%20Lounge.jpg') center 58% / cover;
+}
+
+.about-page-heading {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-page-heading h1 {
+  margin: 0;
+  color: var(--ivory);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.25rem, 6vw, 5.75rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.about-page-heading > p:last-child {
+  max-width: 680px;
+  margin: 22px auto 0;
+  color: rgba(248, 245, 239, 0.78);
+  line-height: 1.75;
+}
+
+.approach-section {
+  padding: 88px 32px;
+  background: var(--charcoal);
+}
+
+.approach-grid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 0.92fr);
+  align-items: center;
+  gap: clamp(48px, 7vw, 88px);
+}
+
+.approach-image {
+  height: 520px;
+  margin: 0;
+  overflow: hidden;
+  background: var(--charcoal);
+}
+
+.approach-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+.approach-image:hover img {
+  transform: scale(1.035);
+}
+
+.approach-copy {
+  max-width: 520px;
+}
+
+.approach-copy h2,
+.dining-experience-heading h2 {
+  margin: 0 0 24px;
+  color: var(--ivory);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.75rem, 4.6vw, 4.5rem);
+  line-height: 1;
+}
+
+.approach-copy p:not(.section-eyebrow),
+.dining-experience-heading > p:last-child {
+  color: rgba(248, 245, 239, 0.76);
+  line-height: 1.75;
+}
+
+.approach-copy p:not(.section-eyebrow) {
+  margin: 0 0 16px;
+}
+
+.dining-experience-section {
+  padding: 88px 32px;
+  border-top: 1px solid rgba(197, 164, 109, 0.18);
+  background: #101010;
+}
+
+.dining-experience-heading {
+  max-width: 760px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.dining-experience-heading h2 {
+  margin-bottom: 18px;
+}
+
+.dining-experience-heading > p:last-child {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.dining-experience-gallery {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dining-experience-gallery figure {
+  aspect-ratio: 4 / 3;
+  margin: 0;
+  overflow: hidden;
+  background: var(--charcoal);
+}
+
+.dining-experience-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+.dining-experience-gallery figure:hover img {
+  transform: scale(1.04);
+}
+
+.about-reservation {
+  background: var(--charcoal);
+  border-top: 1px solid rgba(197, 164, 109, 0.22);
+}
+
+.about-reservation-inner {
+  width: min(1180px, calc(100% - 64px));
+  min-height: 360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.about-reservation h2 {
+  margin: 0;
+  color: var(--ivory);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(2.75rem, 5vw, 4.75rem);
+  line-height: 1;
+}
+
+.about-reservation-inner > p:not(.section-eyebrow) {
+  margin: 20px 0 28px;
+  color: rgba(248, 245, 239, 0.72);
+  line-height: 1.75;
+}
+
+.about-reservation-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.about-reservation-primary,
+.about-reservation-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.about-reservation-primary {
+  min-width: 190px;
+  padding: 0 22px;
+  border: 1px solid var(--gold);
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+.about-reservation-secondary {
+  min-height: 42px;
+  border-bottom: 1px solid rgba(197, 164, 109, 0.7);
+  color: var(--ivory);
+}
+
+@media (max-width: 920px) {
+  .about-page-hero {
+    min-height: 360px;
+    padding: 118px 20px 62px;
+  }
+
+  .approach-section,
+  .dining-experience-section {
+    padding: 68px 20px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .approach-copy {
+    max-width: 680px;
+  }
+
+  .approach-image {
+    height: 480px;
+  }
+
+  .about-reservation-inner {
+    width: min(100% - 40px, 1180px);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-page-hero {
+    min-height: 320px;
+    padding: 112px 16px 52px;
+  }
+
+  .about-page-heading h1 {
+    font-size: 2.75rem;
+  }
+
+  .approach-section,
+  .dining-experience-section {
+    padding: 56px 16px;
+  }
+
+  .approach-grid {
+    gap: 32px;
+  }
+
+  .approach-image {
+    height: 380px;
+  }
+
+  .approach-copy h2,
+  .dining-experience-heading h2,
+  .about-reservation h2 {
+    font-size: 2.75rem;
+  }
+
+  .dining-experience-gallery {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .about-reservation-inner {
+    width: calc(100% - 32px);
+    min-height: 380px;
+  }
+
+  .about-reservation-actions {
+    width: 100%;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .about-reservation-primary {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-image img,
+  .dining-experience-gallery img {
+    transition: none;
+  }
+}

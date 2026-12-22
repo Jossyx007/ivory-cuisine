@@ -1,0 +1,199 @@
+.meals-page {
+  min-height: 100vh;
+  background: var(--charcoal);
+}
+
+.meals-hero {
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  padding: 138px 32px 72px;
+  background:
+    linear-gradient(rgba(23, 23, 23, 0.74), rgba(23, 23, 23, 0.74)),
+    url('/images/hero%20section%20image.jpg') center / cover;
+}
+
+.meals-heading {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  text-align: center;
+}
+
+.meals-heading h1 {
+  max-width: 860px;
+  margin: 0 auto;
+  color: var(--ivory);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(3.25rem, 6vw, 5.75rem);
+  font-weight: 600;
+  line-height: 1;
+}
+
+.meals-heading > p:last-child {
+  max-width: 660px;
+  margin: 22px auto 0;
+  color: rgba(248, 245, 239, 0.78);
+  line-height: 1.75;
+}
+
+.meals-grid-section {
+  padding: 72px 32px 88px;
+  background: var(--charcoal);
+}
+
+.meals-grid {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.meal-card {
+  overflow: hidden;
+  border: 1px solid rgba(197, 164, 109, 0.34);
+  background: rgba(255, 255, 255, 0.025);
+  transition: transform 220ms ease, border-color 220ms ease, background 220ms ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(197, 164, 109, 0.72);
+  background: rgba(255, 255, 255, 0.045);
+}
+
+.meal-image {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--charcoal);
+}
+
+.meal-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 600ms cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+.meal-card:hover .meal-image img {
+  transform: scale(1.055);
+}
+
+.meal-card-content {
+  min-height: 210px;
+  display: flex;
+  flex-direction: column;
+  padding: 26px 24px 22px;
+}
+
+.meal-card h2 {
+  margin: 0 0 10px;
+  color: var(--ivory);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  line-height: 1.1;
+}
+
+.meal-card-content > p {
+  margin: 0;
+  color: rgba(248, 245, 239, 0.68);
+  line-height: 1.65;
+}
+
+.meal-card-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(197, 164, 109, 0.24);
+}
+
+.meal-price {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.meal-card-footer a {
+  color: var(--ivory);
+  font-size: 0.78rem;
+  font-weight: 700;
+  border-bottom: 1px solid var(--gold);
+}
+
+.meals-contact {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 32px;
+  border-top: 1px solid rgba(197, 164, 109, 0.24);
+  background: #101010;
+  text-align: center;
+}
+
+.meals-contact p {
+  margin: 0;
+  color: rgba(248, 245, 239, 0.72);
+}
+
+.meals-contact a {
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+}
+
+@media (max-width: 920px) {
+  .meals-hero {
+    min-height: 320px;
+    padding: 118px 20px 62px;
+  }
+
+  .meals-grid-section {
+    padding: 58px 20px 72px;
+  }
+
+  .meals-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .meals-hero {
+    min-height: 300px;
+    padding: 112px 16px 52px;
+  }
+
+  .meals-heading h1 {
+    font-size: 2.75rem;
+  }
+
+  .meals-grid-section {
+    padding: 48px 16px 60px;
+  }
+
+  .meals-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .meal-card-content {
+    min-height: 190px;
+  }
+
+  .meal-card-footer {
+    align-items: flex-start;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .meal-card,
+  .meal-image img {
+    transition: none;
+  }
+}
